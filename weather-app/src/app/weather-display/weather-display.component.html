@@ -1,0 +1,12 @@
+<div style="text-align:center; margin-top:50px;">
+	<h1>Weather App</h1>
+	<input [(ngModel)]="city" placeholder="Enter city" />
+	<button (click)="getWeather()">Get Weather</button>
+	
+	<div *ngIf="weatherData">
+		<h2>{{ weatherData.location.name }}, {{ weatherData.location.country }} </h2>
+		<p>Temperature: {{ weatherData.current.temp_c }} Celcius</p>
+		<p>Condition: {{ weatherData.current.condition.text }}</p>
+	</div>
+</div>
+
